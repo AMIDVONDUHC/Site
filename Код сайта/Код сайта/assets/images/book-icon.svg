@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bookBack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#64b5f6"/>
+      <stop offset="100%" style="stop-color:#42a5f5"/>
+    </linearGradient>
+    <linearGradient id="bookFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#90caf9"/>
+      <stop offset="100%" style="stop-color:#64b5f6"/>
+    </linearGradient>
+  </defs>
+  <rect x="25" y="15" width="70" height="90" rx="4" ry="12" fill="url(#bookBack)" transform="rotate(-3 60 60)"/>
+  <rect x="30" y="10" width="70" height="90" rx="4" ry="12" fill="url(#bookFront)" transform="rotate(3 60 60)"/>
+  <rect x="35" y="18" width="55" height="70" rx="2" ry="10" fill="white" transform="rotate(3 60 60)"/>
+  <line x1="45" y1="32" x2="80" y2="32" stroke="#e0e0e0" stroke-width="3" stroke-linecap="round" transform="rotate(3 60 60)"/>
+  <line x1="45" y1="42" x2="72" y2="42" stroke="#e0e0e0" stroke-width="3" stroke-linecap="round" transform="rotate(3 60 60)"/>
+  <line x1="45" y1="52" x2="76" y2="52" stroke="#e0e0e0" stroke-width="3" stroke-linecap="round" transform="rotate(3 60 60)"/>
+  <circle cx="60" cy="25" r="8" fill="#ffd166" transform="rotate(3 60 60)"/>
+  <circle cx="60" cy="25" r="4" fill="#ffeb3b" transform="rotate(3 60 60)"/>
+</svg>
